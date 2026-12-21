@@ -1,0 +1,61 @@
+job_id,title,company,city,work_mode,track,min_years_experience,salary_min_pkr,salary_max_pkr,required_skills_raw,nice_to_have_skills_raw,posted_date
+J001,Junior Mobile App Developer,Synthetic Co 22,Hyderabad,hybrid,mobile,1.0,60000,70000,JavaScript | Java | Node.js  | React Native | Git,"React.js,   DJNAGO",2026-05-03
+J002,Junior ML Engineer,Synthetic Co 25,Peshawar,hybrid,ml_engineer,0.0,60000,105000,Panda; Mongo DB; Machine Learning; C++; CSS; scikit learn,python3  ,2026-01-25
+J003,Python Developer,Synthetic Co 19,Islamabad,onsite,backend,1.0,90000,145000,"Python  ,  Git,  communication skills,  sql,  Dokcer,  Flask",mongodb,2026-03-01
+J004,React Developer,Synthetic Co 11,Islamabad,onsite,frontend,1.0,85000,160000,"typescript, Communication, React.js, JS, GIT  , CSS3",,2025-12-06
+J005,Frontend Developer,Synthetic Co 04,Lahore,onsite,frontend,1.0,110000,140000, git/github | TypeScript | tensorflow,,2026-04-17
+J006,Intern AI Engineer,Synthetic Co 19,Quetta,onsite,ml_engineer,0.0,25000,40000,Pandas/GitHub/ml/pytorch/scikit-learn/Sql,,2026-03-05
+J007,Junior Mobile App Developer,Synthetic Co 21,Remote,remote,mobile,1.0,75000,85000,React  | React Native | Typescript | JS |  Node.js | POWER BI,,2026-03-13
+J008,React Native Developer,Synthetic Co 25,Lahore,onsite,mobile,1.5,115000,125000,React/JavaScript/GitHub/React Native,SQL  ,2026-02-03
+J009,Junior Web Developer,Synthetic Co 25,Remote,remote,frontend,0.0,60000,80000,React; HTML; TypeScript,Machine Learning,2026-01-19
+J010,Junior Python Developer,Synthetic Co 22,Multan,onsite,backend,0.0,75000,90000,"Scikit Learn  ,  Django,  nlp",,2026-01-23
+J011,Senior Backend Developer,Synthetic Co 11,Faisalabad,onsite,backend,4.5,255000,285000,git/github; Python ; Sql; Flask,,2025-12-19
+J012,Intern Business Intelligence Analyst,Synthetic Co 19,Quetta,onsite,data_analyst,0.0,35000,60000,"COMMUNICATION , pandas, sql, Python",Deep Learning,2026-02-11
+J013,Junior AI Engineer,Synthetic Co 25,Multan,onsite,ml_engineer,0.0,60000,80000,"Deep Learning ,sklearn,Excel","numpy, SQL",2026-01-18
+J014,Junior Backend Developer,Synthetic Co 14,Sialkot,onsite,backend,0.0,65000,100000,Django |  git | nodejs  ,,2026-02-20
+J015,Intern Web Developer,Synthetic Co 04,Multan,onsite,frontend,0.0,35000,50000,html/react / javascript  /CSS/AWS /TypeScript,pytorch | Power BI,2026-03-04
+J016,Node.js Developer,Synthetic Co 06,Remote,remote,backend,1.0,95000,120000,"HTML5, Node JS  , PostgreSQL, GIT/GITHUB",,2026-02-03
+J017,Junior Data Analyst,Synthetic Co 16,Quetta,onsite,data_analyst,1.0,55000,85000,"Panda,  MS Excel, PowerBI, sql",DL,2026-02-26
+J018,Data Analyst,Synthetic Co 24,Hyderabad,onsite,data_analyst,2.0,115000,150000,"PANDAS, Excel,communication skills,PYTHON",pytorch,2026-01-04
+J019,Senior React Native Developer,Synthetic Co 03,Peshawar,hybrid,mobile,3.5,265000,345000,RN; Git  ; Node.js; JavaScript  ; TS,,2026-01-09
+J020,Senior Web Developer,Synthetic Co 12,Peshawar,hybrid,frontend,5.0,195000,240000," Javscript,CSS3, excel , typescript,TensorFlow",Git | cpp,2026-01-31
+J021,Frontend Developer,Synthetic Co 19,Quetta,onsite,frontend,1.5,80000,105000,Git/DL/HTML/CSS/sklearn,numpy,2026-01-18
+J022,Intern Frontend Developer,Synthetic Co 23,Remote,remote,frontend,0.0,35000,60000,react/html/JavaScript/flask,"TypeScript, Machne Learning, Git",2026-02-05
+J023,Intern Business Intelligence Analyst,Synthetic Co 08,Faisalabad,onsite,data_analyst,0.0,35000,55000,"power bi,COMMUNICATION,linux,pandas",MS Excel | CSS,2026-02-23
+J024,Junior Backend Developer,Synthetic Co 02,Remote,remote,backend,0.5,70000,80000,Postgres | C++   | flask | fastapi | nodejs,PYTHON,2026-04-22
+J025,Intern Web Developer,Synthetic Co 12,Islamabad,onsite,frontend,0.0,25000,50000,"TypeScript,django  ,JAVA","JavaScript, HTML, CSS",2025-12-11
+J026,React Native Developer,Synthetic Co 15,Sialkot,hybrid,mobile,1.0,80000,120000,"node , RN, TS, html","Git,  Fast API",2025-12-26
+J027,Junior AI Engineer,Synthetic Co 10,Rawalpindi,hybrid,ml_engineer,0.5,60000,110000,"pyhton , TF,pytorch  ,numpy,Machine Learning ,Natural Language Processing","scikit-learn,  Java ",2026-02-12
+J028,Intern Python Developer,Synthetic Co 02,Sialkot,onsite,backend,0.0,30000,40000," django,sql,Node JS,Docker,deep learning",,2026-04-24
+J029,Senior Business Intelligence Analyst,Synthetic Co 14,Quetta,onsite,data_analyst,4.0,235000,275000,"power bi,  Python,  Pandas",ReactNative,2026-03-14
+J030,Intern Frontend Developer,Synthetic Co 04,Remote,remote,frontend,0.0,35000,45000,"TYPESCRIPT,  react,  aws  ,  CSS3,  git,  html5",,2026-05-23
+J031,Junior Machine Learning Engineer,Synthetic Co 19,Remote,remote,ml_engineer,0.5,50000,95000," TensorFlow  , PyTorch, PYTHON",Excel,2026-05-21
+J032,Frontend Developer,Synthetic Co 18,Hyderabad,hybrid,frontend,2.0,115000,130000, React | HTML5 | CSS,"Git,  Amazon Web Services  ",2026-02-24
+J033,Frontend Developer,Synthetic Co 03,Lahore,onsite,frontend,1.0,80000,140000,"HTML,  typescript ,  communication skills,  JavaScript",,2026-05-08
+J034,Junior Data Analyst,Synthetic Co 04,Sialkot,onsite,data_analyst,1.0,70000,85000,"communication skills, SQL, Pandas, Excel  ",,2026-05-29
+J035,Junior Node.js Developer,Synthetic Co 15,Multan,onsite,backend,0.0,70000,90000,MongoDB | Node.js | SQL,,2026-02-20
+J036,Junior Backend Developer,Synthetic Co 06,Multan,onsite,backend,1.0,50000,95000,NumPy | Django |  Python ,fastapi,2026-03-11
+J037,Junior React Developer,Synthetic Co 19,Sialkot,hybrid,frontend,1.0,55000,80000,TYPESCRIPT/html5/Postgre SQL/CSS3/React  /linux,,2026-04-05
+J038,Data Associate,Synthetic Co 05,Sialkot,onsite,data_analyst,1.0,100000,130000,SQL | Excel | pandas,Python,2026-01-22
+J039,Intern AI Engineer,Synthetic Co 14,Quetta,hybrid,ml_engineer,0.0,30000,50000, TENSORFLOW; SQL; TypeScript; DL;  NLP; Pandas,"Machine Learning,NUMPY",2025-12-21
+J040,Intern React Native Developer,Synthetic Co 11,Remote,remote,mobile,0.0,25000,55000,"TypeScript,JavaScript,node ",,2026-02-04
+J041,Web Developer,Synthetic Co 15,Peshawar,onsite,frontend,1.0,115000,155000,git/github; Typescript; Natural Language Processing; Javascript; React,Machine Learning ,2026-02-22
+J042,Senior Backend Developer,Synthetic Co 07,Karachi,onsite,backend,3.0,225000,350000,NodeJS; fastapi  ; git; Flask; Django; PostgreSQL,Mongo; Pyhton  ,2026-04-02
+J043,Junior Node.js Developer,Synthetic Co 14,Remote,remote,backend,1.0,75000,100000,django/docker/Excel,machine-learning,2025-12-21
+J044,Junior Business Intelligence Analyst,Synthetic Co 07,Rawalpindi,onsite,data_analyst,0.0,70000,105000,"DJANGO ,python,SQL",Excel,2025-12-25
+J045,Senior Python Developer,Synthetic Co 03,Peshawar,hybrid,backend,4.0,255000,305000,"TensorFlow, Node.js, Git, SQL , cpp, MongoDB",,2026-04-19
+J046,Intern Mobile App Developer,Synthetic Co 11,Peshawar,onsite,mobile,0.0,30000,45000,"git/github, react-native , React  , Node.js",,2026-01-27
+J047,Web Developer,Synthetic Co 04,Hyderabad,onsite,frontend,1.5,90000,145000,"Postgres, React,CSS3 ,TypeScript",Git,2026-03-16
+J048,Data Analyst,Synthetic Co 16,Lahore,onsite,data_analyst,1.0,95000,160000,python3/nlp /Mongo DB /Power BI,Communication Skills/pandas  ,2026-01-02
+J049,Intern AI Engineer,Synthetic Co 10,Sialkot,onsite,ml_engineer,0.0,35000,50000,"Deep Learning,  Excel,  Scikit Learn,  tensorflow",NumPy,2026-05-26
+J050,Senior ML Engineer,Synthetic Co 13,Remote,remote,ml_engineer,4.5,195000,355000, mongodb  | docker |  AWS | SKLEARN,Python/Communication Skills/Power BI,2026-03-22
+J051,Senior Machine Learning Engineer,Synthetic Co 20,Peshawar,onsite,ml_engineer,5.0,250000,280000,numpy | PostgreSQL | SQL | Pandas | MongoDB | TensorFlow,Machne Learning | PyTorch,2026-03-09
+J052,Python Developer,Synthetic Co 25,Quetta,hybrid,backend,1.0,110000,145000,"Flask, DJNAGO, Git, FastAPI",,2025-12-13
+J053,Intern Business Intelligence Analyst,Synthetic Co 24,Rawalpindi,onsite,data_analyst,0.0,30000,60000,"CSS,SQL,MS Excel",,2026-03-05
+J054,Junior React Developer,Synthetic Co 19,Remote,remote,frontend,0.5,65000,100000,"git/github,  JavaScript ,  CSS3  ,  HTML",TS,2026-05-05
+J055,Intern Backend Developer,Synthetic Co 10,Peshawar,onsite,backend,0.0,30000,40000,"MongoDB,  FAST API,   Postgres  ,  DEEP LEARNING,   Communication,  pandas",,2026-05-03
+J056,Junior React Native Developer,Synthetic Co 08,Faisalabad,hybrid,mobile,0.5,75000,100000,"JavaScript,React,TS,git/github,RN",NLP,2025-12-17
+J057,Intern Node.js Developer,Synthetic Co 10,Peshawar,onsite,backend,0.0,30000,60000,AWS; FastAPI; DL,"React Native, Dokcer, postgresql",2026-02-23
+J058,Machine Learning Engineer,Synthetic Co 22,Faisalabad,onsite,ml_engineer,1.0,90000,120000,Communication Skills ; PYTHON; pandas,,2026-03-04
+J059,Junior Web Developer,Synthetic Co 06,Peshawar,onsite,frontend,0.0,65000,100000,TS | mongodb | git/github | CSS,JavaScript,2026-05-20
+J060,Junior Backend Developer,Synthetic Co 05,Hyderabad,onsite,backend,1.0,75000,95000,Machne Learning/COMMUNICATION SKILLS/Django/sql/Python ,MONGODB; postgres,2026-03-26
