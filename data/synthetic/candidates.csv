@@ -1,0 +1,301 @@
+candidate_id,display_name,city,open_to_remote,degree,graduation_year,years_experience,is_fresh_grad,primary_track,skills_raw
+C0001,Candidate 0001,Remote,true,BS Computer Science,2025,0.0,true,ml_engineer,NLP ; TF; nlp
+C0002,Candidate 0002,Sialkot,false,BS Data Science,2026,0.0,true,ml_engineer,"DOCKER,  TensorFlow  ,  sklearn"
+C0003,Candidate 0003,Quetta,true,BS Artificial Intelligence,2024,1.5,false,ml_engineer,"TensorFlow, NLP, deep learning, TypeScript, Python, JAVA, NumPy, Excel  , Tensorflow"
+C0004,Candidate 0004,Hyderabad,false,BS Software Engineering,2022,3.0,false,frontend,React.js | TypeScript | Docker | javascript  | HTML  | PANDA | react native | CSS
+C0005,Candidate 0005,Lahore,true,BS Software Engineering,2025,0.5,true,frontend,git
+C0006,Candidate 0006,Multan,true,BS Mathematics,2025,0.0,true,mobile,"react,  Mongo DB"
+C0007,Candidate 0007,Hyderabad,true,BS Information Technology,2026,0.0,true,mobile,
+C0008,Candidate 0008,Sialkot,true,BS Data Science,2026,0.0,true,data_analyst,"pandas, SQL"
+C0009,Candidate 0009,Hyderabad,false,BS Information Technology,2022,3.0,false,backend,"docker, SQL, DL, Django"
+C0010,Candidate 0010,Islamabad,true,BS Computer Science,2020,5.0,false,ml_engineer,"Pandas,  sklearn,  Torch,  TensorFlow,  Machine Learning,  Deep Learning"
+C0011,Candidate 0011,Gilgit,true,BS Data Science,2025,0.0,true,ml_engineer,DOCKER; Numpy  
+C0012,Candidate 0012,Karachi,true,BS Mathematics,2026,0.5,true,ml_engineer,Natural Language Processing   | sql | Python
+C0013,Candidate 0013,Remote,true,BS Software Engineering,2023,2.0,false,data_analyst,MS Excel | Panda | Power BI | Python | Communication | Sql | RN
+C0014,Candidate 0014,Islamabad,true,BS Electrical Engineering,2026,0.0,true,backend,Flask | SQL | docker | Flask
+C0015,Candidate 0015,Peshawar,true,BS Artificial Intelligence,2022,3.0,false,mobile,"TypeScript ,  RN ,  Node.js,  raect,  docker,  JavaScript,  Machine Learning,  sql"
+C0016,Candidate 0016,Peshawar,true,BS Information Technology,2026,0.5,true,backend,flask; Git; Flask
+C0017,Candidate 0017,Skardu,true,BS Software Engineering,2026,0.0,true,backend,flask/fastapi/DOCKER
+C0018,Candidate 0018,Islamabad,false,BS Information Technology,2023,1.5,false,frontend,Javascript/CSS/ HTML5/Git/React/pandas/TypeScript/React Native/postgresql
+C0019,Candidate 0019,Hyderabad,true,BS Computer Science,2026,0.0,true,ml_engineer,JavaScript
+C0020,Candidate 0020,Rawalpindi,false,BS Computer Science,2025,0.0,true,frontend,git/react/html/typescript
+C0021,Candidate 0021,Sialkot,true,BS Computer Science,2022,2.0,false,frontend," c++, Flask,Djnago,HTML5,TypeScript,excel,CSS,GIT,postgresql"
+C0022,Candidate 0022,Peshawar,true,BS Mathematics,2026,0.5,true,data_analyst," React Native,Communication Skills"
+C0023,Candidate 0023,Peshawar,false,BS Software Engineering,2023,1.0,false,backend,"GitHub,flask,PostgreSQL,TypeScript,C++"
+C0024,Candidate 0024,Multan,true,BS Information Technology,2022,2.5,false,frontend,"Django,  PostgreSQL,  React,  PowerBI,  css,  java"
+C0025,Candidate 0025,Remote,true,BS Data Science,2026,0.0,true,mobile,TypeScript
+C0026,Candidate 0026,Islamabad,false,BS Information Technology,2021,4.0,false,mobile,JavaScript  | django  |  git/github | html | cpp |  deep learning
+C0027,Candidate 0027,Rawalpindi,true,BS Software Engineering,2022,2.5,false,backend,Node.js/Django/FLASK/Git/Sql/mongodb/postgresql/Communication/AWS
+C0028,Candidate 0028,Skardu,true,BS Computer Science,2021,3.0,false,mobile,"TypeScript,scikit-learn, javascript,React"
+C0029,Candidate 0029,Peshawar,true,BS Computer Science,2026,0.5,true,mobile,React/ HTML5/TypeScript/Communication Skills
+C0030,Candidate 0030,Gilgit,true,BS Information Technology,2022,2.0,false,backend,Deep Learning; Postgres ; NumPy  ; Djnago
+C0031,Candidate 0031,Sialkot,true,BS Mathematics,2026,0.0,true,frontend,"html, JavaScript,TypeScript"
+C0032,Candidate 0032,Karachi,false,BS Electrical Engineering,2026,0.5,true,ml_engineer,"scikit-learn, Deep Learning"
+C0033,Candidate 0033,Islamabad,true,BS Data Science,2022,2.0,false,mobile,"NodeJS,  Panda,  JavaScript,  FAST API,  Typescript,  react"
+C0034,Candidate 0034,Hyderabad,false,BS Data Science,2022,2.5,false,mobile,"React, ML, POSTGRESQL  , HTML5, TS  , React Native"
+C0035,Candidate 0035,Faisalabad,true,BS Computer Science,2025,0.0,true,ml_engineer, numpy; Python; SQL;  MACHNE LEARNING
+C0036,Candidate 0036,Lahore,false,BS Artificial Intelligence,2022,2.0,false,frontend,Git | TypeScript | HTML | ReactJS
+C0037,Candidate 0037,Skardu,true,BS Electrical Engineering,2023,2.5,false,backend,MongoDB; Dokcer; Node.js; django; SQL; Flask
+C0038,Candidate 0038,Peshawar,false,BS Software Engineering,2021,3.0,false,backend,"flask,NODE.JS,Djnago,PostgreSQL,react-native"
+C0039,Candidate 0039,Islamabad,true,BS Mathematics,2023,1.0,false,data_analyst,pandas/SQL/python/Linux/Power BI/excel/Pandas
+C0040,Candidate 0040,Quetta,false,BS Software Engineering,2023,1.0,false,backend,flask; postgresql; node; Djnago; MongoDB; SQL; NumPy
+C0041,Candidate 0041,Peshawar,true,BS Information Technology,2026,0.0,true,mobile,TypeScript/react-native/JavaScript
+C0042,Candidate 0042,Hyderabad,false,BS Information Technology,2026,0.0,true,ml_engineer, NLP/sql/Tensorflow/django
+C0043,Candidate 0043,Faisalabad,true,BS Software Engineering,2025,0.0,true,backend,
+C0044,Candidate 0044,Gilgit,true,BS Artificial Intelligence,2025,0.5,true,data_analyst,Pandas
+C0045,Candidate 0045,Hyderabad,true,BS Artificial Intelligence,2023,1.5,false,frontend,"React.js,  Pandas,  Git,  CSS,  JS  "
+C0046,Candidate 0046,Skardu,false,BS Computer Science,2026,0.0,true,data_analyst,"PowerBI,Communication,Sql ,Excel"
+C0047,Candidate 0047,Sialkot,true,BS Software Engineering,2025,0.0,true,mobile,Node.js; javascript ; typescript
+C0048,Candidate 0048,Skardu,true,BS Artificial Intelligence,2023,1.0,false,mobile,RN; ReactJS; NODEJS; typescript; javscript;  Git
+C0049,Candidate 0049,Karachi,false,BS Computer Science,2025,0.0,true,ml_engineer,MACHINE-LEARNING
+C0050,Candidate 0050,Karachi,false,BS Artificial Intelligence,2026,0.5,true,backend,"Dokcer, SQL, Django, fastapi "
+C0051,Candidate 0051,Peshawar,true,BS Information Technology,2023,2.5,false,data_analyst,"sql,power bi,Communication,Panda  ,postgresql ,EXCEL,DJANGO,SQL"
+C0052,Candidate 0052,Faisalabad,false,BS Electrical Engineering,2025,0.0,true,backend,react-native
+C0053,Candidate 0053,Karachi,true,BS Information Technology,2022,2.0,false,mobile,"Raect,  node,  TypeScript,  scikit-learn,  ReactNative,  javascript "
+C0054,Candidate 0054,Sialkot,true,BS Information Technology,2026,0.0,true,data_analyst,
+C0055,Candidate 0055,Peshawar,true,BS Mathematics,2026,0.5,true,backend,
+C0056,Candidate 0056,Multan,true,BS Software Engineering,2024,1.5,false,backend,fastapi/docker/SQL/PostgreSQL
+C0057,Candidate 0057,Islamabad,false,BS Data Science,2026,0.5,true,ml_engineer,Excel  
+C0058,Candidate 0058,Quetta,true,BS Artificial Intelligence,2026,0.5,true,data_analyst,"EXCEL,  COMMUNICATION SKILLS,  Pandas"
+C0059,Candidate 0059,Gilgit,true,BS Artificial Intelligence,2025,0.0,true,backend,postgresql  
+C0060,Candidate 0060,Skardu,false,BS Software Engineering,2025,0.5,true,data_analyst,PowerBI | pandas | JavaScript | python3
+C0061,Candidate 0061,Skardu,true,BS Information Technology,2022,2.5,false,frontend,"GitHub,  PostgreSQL,  TYPESCRIPT,   Machine Learning,  Raect  ,  Numpy  "
+C0062,Candidate 0062,Sialkot,true,BS Electrical Engineering,2025,0.0,true,backend,Sql
+C0063,Candidate 0063,Lahore,true,BS Electrical Engineering,2026,0.0,true,frontend,"TypeScript,React,JavaScript,html"
+C0064,Candidate 0064,Skardu,true,BS Software Engineering,2026,0.5,true,mobile,"JavaScript ,ReactJS"
+C0065,Candidate 0065,Gilgit,false,BS Data Science,2026,0.5,true,backend,"git/github ,  SQL  ,  Power BI"
+C0066,Candidate 0066,Faisalabad,true,BS Mathematics,2026,0.5,true,data_analyst,"Java,Power BI"
+C0067,Candidate 0067,Peshawar,false,BS Mathematics,2026,0.0,true,frontend,"css, JavaScript"
+C0068,Candidate 0068,Skardu,true,BS Artificial Intelligence,2025,0.0,true,backend,git
+C0069,Candidate 0069,Multan,false,BS Data Science,2026,0.0,true,mobile,git /Amazon Web Services/PostgreSQL
+C0070,Candidate 0070,Faisalabad,false,BS Electrical Engineering,2022,2.0,false,frontend,"javascript, Power BI,css,Git,flask,HTML,typescript "
+C0071,Candidate 0071,Islamabad,true,BS Mathematics,2023,1.0,false,mobile, pytorch | React.js | React Native | typescript
+C0072,Candidate 0072,Lahore,true,BS Electrical Engineering,2024,1.5,false,frontend,"Typescript  , Git,  machine-learning, CSS , JavaScript, React"
+C0073,Candidate 0073,Multan,false,BS Mathematics,2026,0.0,true,frontend,"Git,  javascript"
+C0074,Candidate 0074,Rawalpindi,false,BS Computer Science,2023,1.5,false,data_analyst,Communication; power bi; Sql; Python; pandas; MS Excel; docker
+C0075,Candidate 0075,Quetta,true,BS Electrical Engineering,2025,0.0,true,mobile,"Git,  Javscript ,  React,  Node JS"
+C0076,Candidate 0076,Skardu,true,BS Artificial Intelligence,2025,0.0,true,backend,SQL; tensorflow
+C0077,Candidate 0077,Skardu,true,BS Computer Science,2025,0.5,true,data_analyst,Communication 
+C0078,Candidate 0078,Hyderabad,false,BS Software Engineering,2026,0.0,true,frontend,
+C0079,Candidate 0079,Gilgit,false,BS Computer Science,2025,0.0,true,backend,postgresql 
+C0080,Candidate 0080,Hyderabad,true,BS Computer Science,2020,5.0,false,ml_engineer,"pytorch,  sql,  TF,   PANDAS,  TS,  sklearn "
+C0081,Candidate 0081,Sialkot,true,BS Information Technology,2023,1.5,false,ml_engineer,Pandas; SQL; deep learning;  JavaScript; excel; Numpy; Git; ML
+C0082,Candidate 0082,Skardu,true,BS Data Science,2025,0.0,true,data_analyst,PowerBI; JAVA;  Pandas ; Python
+C0083,Candidate 0083,Lahore,true,BS Software Engineering,2025,0.5,true,mobile,react-native; TypeScript;  react-native
+C0084,Candidate 0084,Gilgit,true,BS Electrical Engineering,2022,2.5,false,data_analyst,"PowerBI,SQL,pandas,React Native,c++,excel,PyTorch ,ML,PYTHON  "
+C0085,Candidate 0085,Islamabad,true,BS Information Technology,2026,0.0,true,mobile,fastapi; React Native;  Git; react; Fast API  
+C0086,Candidate 0086,Lahore,true,BS Software Engineering,2025,0.0,true,ml_engineer,postgresql | PYTORCH | DL | TENSORFLOW  
+C0087,Candidate 0087,Peshawar,false,BS Electrical Engineering,2026,0.0,true,mobile,"REACT ,  Typescript"
+C0088,Candidate 0088,Skardu,true,BS Artificial Intelligence,2025,0.0,true,ml_engineer,Scikit Learn
+C0089,Candidate 0089,Peshawar,true,BS Electrical Engineering,2026,0.0,true,backend,Node JS | SQL | communication  
+C0090,Candidate 0090,Gilgit,true,BS Data Science,2026,0.0,true,backend,"fastapi, Mongo DB"
+C0091,Candidate 0091,Sialkot,true,BS Software Engineering,2026,0.0,true,data_analyst,power bi; SQL; communication skills
+C0092,Candidate 0092,Islamabad,true,BS Software Engineering,2026,0.0,true,data_analyst,
+C0093,Candidate 0093,Hyderabad,true,BS Electrical Engineering,2026,0.5,true,ml_engineer,Java | nlp | DEEP LEARNING | flask
+C0094,Candidate 0094,Multan,true,BS Computer Science,2024,1.5,false,frontend,GitHub/Machine Learning  /TS /Javscript/css/Natural Language Processing/node.js  
+C0095,Candidate 0095,Karachi,true,BS Software Engineering,2024,1.0,false,ml_engineer,sklearn; Python; Pandas; Djnago; Deep Learning ; machine-learning
+C0096,Candidate 0096,Skardu,true,BS Information Technology,2025,0.0,true,mobile,Django | typescript | React Native | NODEJS
+C0097,Candidate 0097,Faisalabad,true,BS Computer Science,2026,0.5,true,data_analyst,ms excel; python; TensorFlow
+C0098,Candidate 0098,Skardu,false,BS Artificial Intelligence,2019,5.0,false,ml_engineer,SQL/Deep Learning/Machine Learning/Numpy/django  /Python/git/github  
+C0099,Candidate 0099,Skardu,true,BS Data Science,2025,0.0,true,data_analyst,"pandas,  Communication Skills,  power bi,   excel"
+C0100,Candidate 0100,Gilgit,false,BS Mathematics,2025,0.0,true,ml_engineer,Django | nlp   | Torch  
+C0101,Candidate 0101,Quetta,true,BS Mathematics,2020,4.0,false,data_analyst,"Panda,  excel,  node,  SQL,  Python,  powerbi,  JS,  communication skills,  TS"
+C0102,Candidate 0102,Rawalpindi,true,BS Electrical Engineering,2025,0.0,true,data_analyst,excel; scikit-learn
+C0103,Candidate 0103,Remote,true,BS Mathematics,2026,0.0,true,mobile,"React  ,  React Native,  node.js,  git/github"
+C0104,Candidate 0104,Hyderabad,true,BS Information Technology,2024,1.0,false,frontend,"JavaScript,CSS3,GIT,FastAPI,react,HTML5,TypeScript,communication"
+C0105,Candidate 0105,Sialkot,true,BS Computer Science,2025,0.0,true,mobile,CPP
+C0106,Candidate 0106,Sialkot,true,BS Electrical Engineering,2021,3.0,false,data_analyst, Pandas | Python | Sql | MS Excel | typescript | PowerBI | nlp | DEEP LEARNING | Mongo 
+C0107,Candidate 0107,Islamabad,true,BS Information Technology,2020,4.0,false,mobile,"Machine Learning, React.js , Mongo DB, Git"
+C0108,Candidate 0108,Skardu,true,BS Software Engineering,2026,0.0,true,ml_engineer,deep learning
+C0109,Candidate 0109,Remote,true,BS Electrical Engineering,2025,0.0,true,mobile,git/github/JavaScript
+C0110,Candidate 0110,Faisalabad,true,BS Data Science,2026,0.5,true,frontend,CSS3 | TS | HTML5
+C0111,Candidate 0111,Hyderabad,true,BS Information Technology,2019,5.0,false,ml_engineer,C++/scikit-learn/Machine Learning/ TENSORFLOW/Java
+C0112,Candidate 0112,Peshawar,true,BS Information Technology,2026,0.0,true,data_analyst,POWER BI | excel | python3
+C0113,Candidate 0113,Skardu,false,BS Software Engineering,2019,5.0,false,backend,"Node.js,fastapi,PyTorch,Linux"
+C0114,Candidate 0114,Sialkot,false,BS Artificial Intelligence,2023,2.0,false,data_analyst,SQL; COMMUNICATION SKILLS; Panda; Torch ; Power BI
+C0115,Candidate 0115,Rawalpindi,true,BS Mathematics,2023,2.0,false,backend,fastapi/sql  /PostgreSQL/django/Git/Node JS
+C0116,Candidate 0116,Peshawar,true,BS Software Engineering,2026,0.0,true,data_analyst,Panda; communication skills; SQL
+C0117,Candidate 0117,Lahore,true,BS Artificial Intelligence,2025,0.5,true,mobile,"JAVASCRIPT,Node.js"
+C0118,Candidate 0118,Hyderabad,true,BS Electrical Engineering,2023,2.5,false,ml_engineer,"scikit learn, Panda, Deep Learning, Flask, Docker, AMAZON WEB SERVICES"
+C0119,Candidate 0119,Sialkot,false,BS Electrical Engineering,2026,0.5,true,mobile,Node.js | REACT  | deep learning | Git 
+C0120,Candidate 0120,Peshawar,false,BS Artificial Intelligence,2025,0.0,true,ml_engineer,
+C0121,Candidate 0121,Faisalabad,true,BS Computer Science,2024,1.0,false,backend,"HTML ,postgresql,Mongo DB,Flask,JavaScript, fastapi,HTML5"
+C0122,Candidate 0122,Lahore,true,BS Software Engineering,2025,0.0,true,data_analyst,Excel
+C0123,Candidate 0123,Skardu,true,BS Information Technology,2026,0.5,true,data_analyst,PyTorch; PANDAS
+C0124,Candidate 0124,Lahore,true,BS Information Technology,2026,0.5,true,backend,fastapi
+C0125,Candidate 0125,Hyderabad,true,BS Information Technology,2024,1.0,false,backend, Django; PYTHON; MongoDB; postgresql  
+C0126,Candidate 0126,Sialkot,true,BS Artificial Intelligence,2022,3.0,false,ml_engineer,nlp/NumPy/Pandas/Machine Learning
+C0127,Candidate 0127,Hyderabad,true,BS Data Science,2026,0.0,true,data_analyst,TensorFlow/Javascript/POWERBI
+C0128,Candidate 0128,Remote,true,BS Mathematics,2025,0.0,true,data_analyst,communication skills; python3;  SQL; POWER BI
+C0129,Candidate 0129,Sialkot,false,BS Information Technology,2023,1.5,false,mobile,"communication, git, React.js, TypeScript"
+C0130,Candidate 0130,Faisalabad,true,BS Mathematics,2025,0.0,true,backend,Django; Power BI; Java
+C0131,Candidate 0131,Islamabad,true,BS Electrical Engineering,2025,0.0,true,backend," Flask,  Git"
+C0132,Candidate 0132,Hyderabad,true,BS Software Engineering,2025,0.0,true,ml_engineer, TF/machine-learning/Git
+C0133,Candidate 0133,Islamabad,true,BS Data Science,2020,4.0,false,frontend,"Pyhton ,  Natural Language Processing,  html,  aws,  Git,  CSS3"
+C0134,Candidate 0134,Rawalpindi,true,BS Data Science,2025,0.0,true,frontend,"TypeScript  , React"
+C0135,Candidate 0135,Multan,false,BS Artificial Intelligence,2023,1.0,false,backend,"fastapi,Node.js,Mongo DB,C++,PyTorch,PYTHON"
+C0136,Candidate 0136,Islamabad,true,BS Software Engineering,2021,4.0,false,mobile,"TypeScript,  Javscript,  NodeJS,  django,  ReactNative ,   REACT.JS  ,  git/github,  c++"
+C0137,Candidate 0137,Hyderabad,true,BS Artificial Intelligence,2025,0.0,true,mobile,TypeScript/React.js /Communication Skills
+C0138,Candidate 0138,Quetta,false,BS Artificial Intelligence,2021,3.0,false,frontend,git | react | Deep Learning | javascript | CSS3  | HTML | typescript | MACHNE LEARNING
+C0139,Candidate 0139,Skardu,false,BS Data Science,2025,0.0,true,frontend,"JS , TypeScript, HTML"
+C0140,Candidate 0140,Rawalpindi,true,BS Software Engineering,2026,0.0,true,ml_engineer,
+C0141,Candidate 0141,Peshawar,true,BS Electrical Engineering,2025,0.5,true,frontend,JS/typescript/HTML
+C0142,Candidate 0142,Sialkot,true,BS Data Science,2023,2.0,false,backend,Docker | mongodb  | Node.js | java | Flask | FastAPI
+C0143,Candidate 0143,Faisalabad,true,BS Computer Science,2026,0.5,true,ml_engineer,"numpy,  Machne Learning,  sql ,  Raect"
+C0144,Candidate 0144,Hyderabad,false,BS Computer Science,2026,0.0,true,frontend, c++; TypeScript; React; Node.js
+C0145,Candidate 0145,Faisalabad,false,BS Electrical Engineering,2026,0.0,true,data_analyst,"excel,  Communication Skills"
+C0146,Candidate 0146,Multan,true,BS Mathematics,2022,2.0,false,data_analyst,SQL | Communication | pandas | Power BI  | python | node.js | FastAPI
+C0147,Candidate 0147,Gilgit,true,BS Information Technology,2019,5.0,false,data_analyst,REACTNATIVE/Excel/aws/Communication  
+C0148,Candidate 0148,Sialkot,false,BS Information Technology,2026,0.0,true,ml_engineer,"scikit-learn,  MONGO ,   TensorFlow,  numpy"
+C0149,Candidate 0149,Peshawar,false,BS Electrical Engineering,2024,1.0,false,ml_engineer,Sql | HTML | pytorch | ML  
+C0150,Candidate 0150,Karachi,false,BS Software Engineering,2026,0.0,true,frontend,
+C0151,Candidate 0151,Quetta,true,BS Data Science,2020,4.0,false,ml_engineer,"Deep Learning, excel, pytorch, TensorFlow  ,  nodejs , PYTHON  ,  nlp  "
+C0152,Candidate 0152,Faisalabad,false,BS Information Technology,2025,0.5,true,backend,"TypeScript , Mongo"
+C0153,Candidate 0153,Skardu,true,BS Data Science,2025,0.0,true,ml_engineer,
+C0154,Candidate 0154,Quetta,true,BS Artificial Intelligence,2025,0.0,true,mobile,TypeScript  /React 
+C0155,Candidate 0155,Sialkot,true,BS Information Technology,2025,0.5,true,frontend,"TypeScript, react"
+C0156,Candidate 0156,Faisalabad,true,BS Software Engineering,2026,0.0,true,mobile,"REACT-NATIVE, Node.js"
+C0157,Candidate 0157,Sialkot,true,BS Software Engineering,2025,0.0,true,mobile,power bi 
+C0158,Candidate 0158,Faisalabad,true,BS Mathematics,2023,1.0,false,backend,PostgreSQL | git/github | MongoDB |  SQL | Machine Learning | Python | nodejs  
+C0159,Candidate 0159,Islamabad,true,BS Software Engineering,2025,0.0,true,mobile,"REACT-NATIVE,React"
+C0160,Candidate 0160,Peshawar,true,BS Data Science,2025,0.0,true,backend,sql  
+C0161,Candidate 0161,Peshawar,true,BS Artificial Intelligence,2023,1.0,false,frontend,JAVASCRIPT; ReactJS; GitHub; DL;  TypeScript; excel ; html
+C0162,Candidate 0162,Hyderabad,true,BS Artificial Intelligence,2025,0.0,true,backend,deep learning
+C0163,Candidate 0163,Islamabad,false,BS Data Science,2025,0.0,true,frontend,HTML; JS  ; React
+C0164,Candidate 0164,Faisalabad,false,BS Software Engineering,2025,0.0,true,data_analyst,Python
+C0165,Candidate 0165,Quetta,true,BS Information Technology,2020,5.0,false,frontend,"git/github  ,Django,javascript,TypeScript,raect,HTML,CSS,TensorFlow"
+C0166,Candidate 0166,Gilgit,false,BS Artificial Intelligence,2025,0.5,true,data_analyst,"Machine Learning, COMMUNICATION SKILLS, Sql, excel"
+C0167,Candidate 0167,Lahore,true,BS Software Engineering,2025,0.0,true,frontend,Javascript/css3/HTML/Git 
+C0168,Candidate 0168,Faisalabad,true,BS Data Science,2022,3.0,false,mobile,React Native  | JS | flask | Node JS | React  |  Dokcer | typescript | git
+C0169,Candidate 0169,Lahore,true,BS Artificial Intelligence,2025,0.0,true,backend,"Dokcer,  SQL,   nodejs"
+C0170,Candidate 0170,Multan,true,BS Mathematics,2026,0.0,true,ml_engineer,"Machine Learning, Panda, numpy,  SQL"
+C0171,Candidate 0171,Quetta,false,BS Artificial Intelligence,2023,1.5,false,backend,GIT | Node.js | Dokcer | Mongo DB | flask | Pyhton  | React Native
+C0172,Candidate 0172,Skardu,true,BS Data Science,2025,0.0,true,ml_engineer, scikit-learn
+C0173,Candidate 0173,Faisalabad,true,BS Mathematics,2025,0.5,true,mobile,tensorflow/TypeScript/react/NodeJS
+C0174,Candidate 0174,Hyderabad,true,BS Artificial Intelligence,2026,0.0,true,mobile,TypeScript
+C0175,Candidate 0175,Rawalpindi,true,BS Electrical Engineering,2022,3.0,false,mobile,"nodejs, nlp,  java , Communication Skills,  cpp, ReactNative, TS "
+C0176,Candidate 0176,Quetta,true,BS Computer Science,2021,4.0,false,backend,Django; git; Node.js; linux; Sql; fastapi; Machine Learning; flask; TypeScript
+C0177,Candidate 0177,Islamabad,true,BS Mathematics,2022,2.5,false,ml_engineer,"flask, machine learning, Mongo, Deep Learning, nlp, PyTorch, Python"
+C0178,Candidate 0178,Islamabad,true,BS Data Science,2026,0.0,true,backend,
+C0179,Candidate 0179,Peshawar,false,BS Software Engineering,2026,0.5,true,mobile,"Node.js  , TypeScript, REACTJS  , Docker"
+C0180,Candidate 0180,Remote,true,BS Information Technology,2026,0.0,true,ml_engineer,power bi | python
+C0181,Candidate 0181,Peshawar,false,BS Artificial Intelligence,2026,0.5,true,data_analyst,Excel
+C0182,Candidate 0182,Islamabad,true,BS Artificial Intelligence,2022,2.0,false,backend,Djnago; MongoDB; Flask; sql; aws; Node.js; Git; python; ReactNative
+C0183,Candidate 0183,Faisalabad,true,BS Electrical Engineering,2026,0.5,true,mobile,React.js | Docker   | Node JS | REACT NATIVE 
+C0184,Candidate 0184,Islamabad,true,BS Computer Science,2023,2.0,false,mobile,"RN,  Node.js  ,  JavaScript,  HTML,  git/github,  typescript "
+C0185,Candidate 0185,Multan,true,BS Data Science,2023,2.5,false,data_analyst,"python3, excel, Linux, SQL, Communication, PowerBI , Pandas, PyTorch, NLP"
+C0186,Candidate 0186,Hyderabad,true,BS Software Engineering,2026,0.0,true,frontend,"html, JavaScript "
+C0187,Candidate 0187,Skardu,true,BS Information Technology,2025,0.0,true,mobile,MongoDB
+C0188,Candidate 0188,Hyderabad,true,BS Data Science,2025,0.5,true,data_analyst,PyTorch
+C0189,Candidate 0189,Islamabad,true,BS Artificial Intelligence,2023,1.5,false,backend,"java  ,  Ubuntu,  sql,  python3,   Docker,  React,  postgresql"
+C0190,Candidate 0190,Karachi,false,BS Computer Science,2026,0.0,true,data_analyst,React  /PowerBI/pandas
+C0191,Candidate 0191,Faisalabad,false,BS Artificial Intelligence,2023,2.0,false,data_analyst,PYTHON;  NodeJS; PyTorch;  sql; Pandas;  FastAPI  ; GitHub
+C0192,Candidate 0192,Faisalabad,false,BS Electrical Engineering,2022,2.5,false,ml_engineer,Deep Learning  ; PyTorch; PowerBI; pandas; SQL; tf; python3  ; deep learning 
+C0193,Candidate 0193,Quetta,true,BS Mathematics,2025,0.0,true,data_analyst,"PowerBI,  Communication,  Python,  Excel"
+C0194,Candidate 0194,Sialkot,true,BS Software Engineering,2026,0.0,true,ml_engineer,NLP | Panda | AMAZON WEB SERVICES | Python 
+C0195,Candidate 0195,Karachi,false,BS Electrical Engineering,2019,5.0,false,data_analyst,"Communication, excel, power bi, Pyhton, DL, SQL"
+C0196,Candidate 0196,Rawalpindi,false,BS Computer Science,2020,5.0,false,mobile," react,HTML,Node.js,Javscript,TypeScript,Git ,React Native, Deep Learning ,POWER BI"
+C0197,Candidate 0197,Karachi,false,BS Artificial Intelligence,2025,0.0,true,ml_engineer," Power BI , ML,sql"
+C0198,Candidate 0198,Quetta,true,BS Computer Science,2021,3.0,false,mobile,React /Docker/ node/Python
+C0199,Candidate 0199,Hyderabad,false,BS Artificial Intelligence,2026,0.0,true,data_analyst,Django; Communication; Excel
+C0200,Candidate 0200,Skardu,true,BS Information Technology,2026,0.0,true,backend,Python
+C0201,Candidate 0201,Faisalabad,true,BS Information Technology,2026,0.0,true,data_analyst,SQL 
+C0202,Candidate 0202,Remote,true,BS Electrical Engineering,2025,0.0,true,data_analyst,React
+C0203,Candidate 0203,Sialkot,true,BS Information Technology,2025,0.0,true,data_analyst,excel | communication | Pandas | sql
+C0204,Candidate 0204,Quetta,true,BS Computer Science,2026,0.0,true,mobile,git; Javscript; TypeScript;  React
+C0205,Candidate 0205,Gilgit,true,BS Data Science,2025,0.0,true,mobile,Typescript; JavaScript
+C0206,Candidate 0206,Quetta,false,BS Artificial Intelligence,2019,5.0,false,frontend,"Communication Skills,CSS ,react,Deep Learning,Git,TS,Numpy"
+C0207,Candidate 0207,Multan,true,BS Software Engineering,2025,0.5,true,backend,"Docker,Git, django"
+C0208,Candidate 0208,Karachi,false,BS Data Science,2022,2.0,false,data_analyst,Panda; FastAPI; Communication; PowerBI; excel; Python;  TensorFlow  
+C0209,Candidate 0209,Skardu,true,BS Software Engineering,2026,0.0,true,backend,MONGODB 
+C0210,Candidate 0210,Gilgit,false,BS Electrical Engineering,2025,0.0,true,backend,"Flask, css , POWER BI  ,  postgresql,  Flask"
+C0211,Candidate 0211,Gilgit,true,BS Computer Science,2024,1.0,false,data_analyst,"Deep Learning,  MS Excel,  Panda,  PYTHON,  Power BI,  Sql,  communication skills"
+C0212,Candidate 0212,Faisalabad,false,BS Data Science,2022,3.0,false,backend, MongoDB/ Djnago/ Pyhton/git
+C0213,Candidate 0213,Rawalpindi,true,BS Software Engineering,2026,0.0,true,frontend,
+C0214,Candidate 0214,Rawalpindi,true,BS Software Engineering,2026,0.0,true,data_analyst,power bi
+C0215,Candidate 0215,Islamabad,true,BS Software Engineering,2022,2.0,false,ml_engineer,PyTorch; sql; PANDAS; Git; TensorFlow; MACHINE LEARNING; sklearn
+C0216,Candidate 0216,Peshawar,true,BS Information Technology,2020,4.0,false,mobile,"nodejs, reactjs, Javascript,  TypeScript, Python, react-native, Git , CSS, mongodb"
+C0217,Candidate 0217,Karachi,true,BS Mathematics,2025,0.0,true,frontend,css; Javascript; HTML
+C0218,Candidate 0218,Peshawar,false,BS Mathematics,2025,0.0,true,backend,"postgresql,  DJANGO,  Node.js"
+C0219,Candidate 0219,Skardu,false,BS Electrical Engineering,2026,0.5,true,backend,MongoDB
+C0220,Candidate 0220,Islamabad,false,BS Electrical Engineering,2026,0.5,true,mobile,ReactJS | flask | JavaScript 
+C0221,Candidate 0221,Peshawar,true,BS Computer Science,2023,2.0,false,ml_engineer,TensorFlow | java | NLP | c++ | PostgreSQL | tf
+C0222,Candidate 0222,Skardu,true,BS Electrical Engineering,2026,0.0,true,backend, nodejs
+C0223,Candidate 0223,Hyderabad,true,BS Artificial Intelligence,2020,5.0,false,data_analyst,"Amazon Web Services,  Python,  power bi,  Dokcer,  HTML5"
+C0224,Candidate 0224,Lahore,true,BS Artificial Intelligence,2026,0.0,true,ml_engineer,C++ |  pandas
+C0225,Candidate 0225,Gilgit,true,BS Mathematics,2023,1.5,false,frontend, Git /CSS /Linux/HTML/javascript  /TypeScript/excel/fastapi/java
+C0226,Candidate 0226,Lahore,true,BS Data Science,2026,0.0,true,backend,"flask, django"
+C0227,Candidate 0227,Quetta,false,BS Software Engineering,2026,0.0,true,mobile,node 
+C0228,Candidate 0228,Multan,true,BS Mathematics,2025,0.0,true,data_analyst,Communication Skills  | powerbi | Panda | sql
+C0229,Candidate 0229,Multan,true,BS Electrical Engineering,2019,5.0,false,mobile,"React Native, pytorch, Typescript, ReactJS, PYTHON"
+C0230,Candidate 0230,Lahore,true,BS Artificial Intelligence,2026,0.0,true,backend,Deep Learning
+C0231,Candidate 0231,Hyderabad,true,BS Electrical Engineering,2023,1.0,false,mobile,ReactNative | Typescript | NODE.JS | REACT.JS | javascript | aws | sql
+C0232,Candidate 0232,Islamabad,true,BS Data Science,2025,0.0,true,data_analyst,fastapi; Excel
+C0233,Candidate 0233,Karachi,true,BS Electrical Engineering,2025,0.5,true,backend,Flask; PyTorch; Python
+C0234,Candidate 0234,Skardu,true,BS Artificial Intelligence,2021,3.0,false,frontend,"HTML, CSS, JavaScript, GitHub, Machine Learning,  TypeScript, ReactJS, scikit learn"
+C0235,Candidate 0235,Rawalpindi,false,BS Software Engineering,2026,0.0,true,data_analyst,Mongo/TypeScript
+C0236,Candidate 0236,Karachi,true,BS Mathematics,2026,0.0,true,frontend,html
+C0237,Candidate 0237,Karachi,true,BS Software Engineering,2025,0.5,true,mobile,"REACT.JS ,  javscript,  mongo db,  reactjs"
+C0238,Candidate 0238,Faisalabad,false,BS Artificial Intelligence,2026,0.0,true,mobile, CSS3
+C0239,Candidate 0239,Rawalpindi,false,BS Electrical Engineering,2025,0.0,true,mobile,React | javascript   | typescript | React
+C0240,Candidate 0240,Multan,true,BS Mathematics,2020,4.0,false,data_analyst,Sql  /python/Power BI/Git/react-native/Excel
+C0241,Candidate 0241,Lahore,true,BS Computer Science,2020,5.0,false,mobile,"JavaScript,  Python  ,  React,  SQL,  ts ,  Java,  Torch,  node,   sklearn"
+C0242,Candidate 0242,Rawalpindi,false,BS Mathematics,2023,1.0,false,mobile,node; react  ; TS; JavaScript; reactnative  ; git; C++; PostgreSQL; CSS3 
+C0243,Candidate 0243,Remote,true,BS Electrical Engineering,2026,0.0,true,frontend,"CSS,  html,  aws"
+C0244,Candidate 0244,Skardu,false,BS Computer Science,2023,2.5,false,mobile,"REACT NATIVE, TF, JavaScript, Git  "
+C0245,Candidate 0245,Peshawar,true,BS Data Science,2026,0.5,true,data_analyst,Communication Skills; HTML5; NODE; scikit-learn
+C0246,Candidate 0246,Rawalpindi,false,BS Software Engineering,2026,0.5,true,ml_engineer,TensorFlow/Python/React Native  /Sql
+C0247,Candidate 0247,Gilgit,true,BS Artificial Intelligence,2026,0.0,true,backend,"django, Postgre SQL "
+C0248,Candidate 0248,Skardu,true,BS Data Science,2023,1.5,false,frontend,Javascript/ CSS3  /scikit-learn/Djnago/Git
+C0249,Candidate 0249,Islamabad,true,BS Electrical Engineering,2026,0.5,true,backend,"Ubuntu, Fast API  "
+C0250,Candidate 0250,Hyderabad,false,BS Electrical Engineering,2021,3.0,false,ml_engineer,"Panda, communication skills, Deep Learning  , NUMPY"
+C0251,Candidate 0251,Islamabad,true,BS Software Engineering,2022,2.5,false,backend,"reactjs, Postgre SQL, sql,  Mongo "
+C0252,Candidate 0252,Skardu,false,BS Artificial Intelligence,2026,0.5,true,data_analyst,Communication Skills
+C0253,Candidate 0253,Peshawar,true,BS Data Science,2023,1.0,false,frontend,react  ; Flask; CSS ; Git; HTML; Typescript; React Native; JavaScript
+C0254,Candidate 0254,Multan,true,BS Information Technology,2026,0.5,true,backend,python   | git/github |  Java
+C0255,Candidate 0255,Skardu,false,BS Data Science,2024,1.0,false,backend, python/HTML/sql/Torch/Node.js/Amazon Web Services
+C0256,Candidate 0256,Hyderabad,false,BS Mathematics,2021,4.0,false,data_analyst,"python3,SQL,css,Power BI,Pandas"
+C0257,Candidate 0257,Hyderabad,true,BS Data Science,2025,0.5,true,frontend,React  
+C0258,Candidate 0258,Multan,true,BS Computer Science,2026,0.0,true,data_analyst,"SQL,FastAPI,POWER BI,Panda"
+C0259,Candidate 0259,Peshawar,false,BS Software Engineering,2026,0.5,true,data_analyst,sql
+C0260,Candidate 0260,Skardu,true,BS Information Technology,2025,0.0,true,backend, Django/Node.js/sql/ django  
+C0261,Candidate 0261,Multan,true,BS Data Science,2025,0.0,true,backend,COMMUNICATION; mongodb; linux ; SQL
+C0262,Candidate 0262,Hyderabad,true,BS Computer Science,2024,1.0,false,ml_engineer,sql/PyTorch/Tensorflow/Pyhton/pandas/Scikit Learn/NLP
+C0263,Candidate 0263,Lahore,false,BS Electrical Engineering,2021,3.0,false,backend,POSTGRE SQL; dokcer; Django; flask ; git  ; TS; Pyhton; communication skills ; sql
+C0264,Candidate 0264,Faisalabad,true,BS Software Engineering,2022,2.5,false,ml_engineer,Machine Learning/TF/scikit learn/SQL/deep learning/dokcer
+C0265,Candidate 0265,Rawalpindi,false,BS Mathematics,2025,0.0,true,backend,"node,  MongoDB"
+C0266,Candidate 0266,Gilgit,true,BS Software Engineering,2025,0.0,true,ml_engineer,PyTorch
+C0267,Candidate 0267,Lahore,true,BS Electrical Engineering,2024,1.5,false,mobile,nodejs/ReactNative/ Python/React
+C0268,Candidate 0268,Rawalpindi,false,BS Information Technology,2026,0.0,true,mobile,"TS, Javascript  , CSS  "
+C0269,Candidate 0269,Hyderabad,true,BS Software Engineering,2026,0.0,true,data_analyst,PANDAS 
+C0270,Candidate 0270,Multan,true,BS Electrical Engineering,2025,0.0,true,data_analyst,
+C0271,Candidate 0271,Sialkot,false,BS Data Science,2026,0.5,true,mobile,Git/REACT
+C0272,Candidate 0272,Remote,true,BS Data Science,2025,0.0,true,mobile,"JS  ,  TYPESCRIPT"
+C0273,Candidate 0273,Sialkot,true,BS Computer Science,2019,5.0,false,frontend,html | dl | TypeScript | javascript   | CSS  
+C0274,Candidate 0274,Sialkot,true,BS Computer Science,2025,0.0,true,backend,"Python,sql,power bi,nlp"
+C0275,Candidate 0275,Gilgit,true,BS Electrical Engineering,2026,0.0,true,ml_engineer,TENSORFLOW | sklearn 
+C0276,Candidate 0276,Lahore,true,BS Data Science,2026,0.0,true,mobile,JAVA
+C0277,Candidate 0277,Karachi,true,BS Data Science,2026,0.0,true,ml_engineer,NumPy /scikit-learn/javascript/Deep Learning
+C0278,Candidate 0278,Skardu,true,BS Information Technology,2025,0.0,true,ml_engineer,"numpy,Linux"
+C0279,Candidate 0279,Faisalabad,true,BS Software Engineering,2025,0.5,true,mobile,Node JS
+C0280,Candidate 0280,Multan,true,BS Mathematics,2026,0.0,true,backend,"sql,node,Communication,FastAPI"
+C0281,Candidate 0281,Hyderabad,false,BS Artificial Intelligence,2025,0.5,true,ml_engineer,"JavaScript,  Machine Learning"
+C0282,Candidate 0282,Hyderabad,true,BS Computer Science,2026,0.0,true,ml_engineer,"TF,  PyTorch,  Pandas  ,   SQL"
+C0283,Candidate 0283,Peshawar,false,BS Mathematics,2025,0.0,true,data_analyst,Excel/POWERBI/ ML
+C0284,Candidate 0284,Quetta,true,BS Data Science,2021,3.0,false,backend,Node.js | postgresql  | nlp | ReactJS | FastAPI
+C0285,Candidate 0285,Karachi,true,BS Data Science,2025,0.0,true,frontend,"css,  React"
+C0286,Candidate 0286,Gilgit,true,BS Software Engineering,2025,0.5,true,backend,"Pandas  , mongodb"
+C0287,Candidate 0287,Karachi,true,BS Artificial Intelligence,2025,0.0,true,frontend,"HTML,CSS,Natural Language Processing  ,ReactJS"
+C0288,Candidate 0288,Hyderabad,true,BS Artificial Intelligence,2026,0.0,true,mobile,javascript | HTML
+C0289,Candidate 0289,Sialkot,false,BS Software Engineering,2023,2.0,false,data_analyst,"Communication Skills,  SQL  ,  Pandas,  Excel"
+C0290,Candidate 0290,Peshawar,true,BS Electrical Engineering,2020,5.0,false,backend,git | TENSORFLOW | Mongo DB | Flask | NodeJS  | Django | linux | PYTHON
+C0291,Candidate 0291,Karachi,true,BS Software Engineering,2020,4.0,false,frontend,"HTML,React,TypeScript,sklearn ,power bi,Git"
+C0292,Candidate 0292,Rawalpindi,true,BS Mathematics,2022,2.0,false,ml_engineer,"pandas,  sql,  TensorFlow,  PyTorch,  Pyhton"
+C0293,Candidate 0293,Quetta,true,BS Computer Science,2019,5.0,false,frontend,"html5, Typescript, Linux, JavaScript  , Djnago, REACTJS ,  Python "
+C0294,Candidate 0294,Islamabad,false,BS Information Technology,2025,0.0,true,frontend,"GitHub, NUMPY"
+C0295,Candidate 0295,Faisalabad,true,BS Computer Science,2025,0.0,true,data_analyst,sql/Pandas  /PowerBI/communication skills
+C0296,Candidate 0296,Quetta,true,BS Data Science,2025,0.0,true,frontend,"nlp,  html5"
+C0297,Candidate 0297,Gilgit,true,BS Software Engineering,2026,0.0,true,frontend,HTML; Javascript; HTML
+C0298,Candidate 0298,Faisalabad,true,BS Data Science,2026,0.0,true,frontend,"Git, css, REACT, html"
+C0299,Candidate 0299,Rawalpindi,true,BS Electrical Engineering,2026,0.0,true,ml_engineer,Python; NumPy; Djnago; pandas
+C0300,Candidate 0300,Gilgit,true,BS Artificial Intelligence,2020,4.0,false,frontend,HTML | github | Python | TypeScript  | Raect   | JAVSCRIPT | CSS
