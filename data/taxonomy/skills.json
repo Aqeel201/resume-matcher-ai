@@ -1,0 +1,295 @@
+{
+  "version": "tax-2026.12",
+  "description": "Canonical skill taxonomy for resume-matcher-ai (RFC-001 section 3). Aliases are stored after normalisation: trim, lower-case, collapse whitespace. Mandatory vs nice-to-have is defined per job post (required_skills / nice_to_have_skills), not here.",
+  "normalisation": {
+    "steps": [
+      "trim",
+      "lower-case",
+      "collapse whitespace",
+      "alias lookup",
+      "fuzzy match (Levenshtein <= 1, length >= 5, canonical names only)",
+      "else UNKNOWN"
+    ],
+    "separators": [
+      ",",
+      ";",
+      "|",
+      "/"
+    ],
+    "no_fuzzy_short_aliases": [
+      "dl",
+      "js",
+      "ml",
+      "rn",
+      "tf",
+      "ts"
+    ]
+  },
+  "categories": [
+    "backend",
+    "data",
+    "database",
+    "devops",
+    "frontend",
+    "language",
+    "ml",
+    "mobile",
+    "soft"
+  ],
+  "skills": [
+    {
+      "canonical": "aws",
+      "display": "AWS",
+      "category": "devops",
+      "aliases": [
+        "amazon web services"
+      ]
+    },
+    {
+      "canonical": "c++",
+      "display": "C++",
+      "category": "language",
+      "aliases": [
+        "cpp"
+      ]
+    },
+    {
+      "canonical": "communication",
+      "display": "Communication",
+      "category": "soft",
+      "aliases": [
+        "communication skills"
+      ]
+    },
+    {
+      "canonical": "css",
+      "display": "CSS",
+      "category": "frontend",
+      "aliases": [
+        "css3"
+      ]
+    },
+    {
+      "canonical": "deep learning",
+      "display": "Deep Learning",
+      "category": "ml",
+      "aliases": [
+        "dl"
+      ]
+    },
+    {
+      "canonical": "django",
+      "display": "Django",
+      "category": "backend",
+      "aliases": [
+        "djnago"
+      ]
+    },
+    {
+      "canonical": "docker",
+      "display": "Docker",
+      "category": "devops",
+      "aliases": [
+        "dokcer"
+      ]
+    },
+    {
+      "canonical": "excel",
+      "display": "Excel",
+      "category": "data",
+      "aliases": [
+        "ms excel"
+      ]
+    },
+    {
+      "canonical": "fastapi",
+      "display": "FastAPI",
+      "category": "backend",
+      "aliases": [
+        "fast api"
+      ]
+    },
+    {
+      "canonical": "flask",
+      "display": "Flask",
+      "category": "backend",
+      "aliases": []
+    },
+    {
+      "canonical": "git",
+      "display": "Git",
+      "category": "devops",
+      "aliases": [
+        "git/github",
+        "github"
+      ]
+    },
+    {
+      "canonical": "html",
+      "display": "HTML",
+      "category": "frontend",
+      "aliases": [
+        "html5"
+      ]
+    },
+    {
+      "canonical": "java",
+      "display": "Java",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "canonical": "javascript",
+      "display": "JavaScript",
+      "category": "language",
+      "aliases": [
+        "javscript",
+        "js"
+      ]
+    },
+    {
+      "canonical": "linux",
+      "display": "Linux",
+      "category": "devops",
+      "aliases": [
+        "ubuntu"
+      ]
+    },
+    {
+      "canonical": "machine learning",
+      "display": "Machine Learning",
+      "category": "ml",
+      "aliases": [
+        "machine-learning",
+        "machne learning",
+        "ml"
+      ]
+    },
+    {
+      "canonical": "mongodb",
+      "display": "MongoDB",
+      "category": "database",
+      "aliases": [
+        "mongo",
+        "mongo db"
+      ]
+    },
+    {
+      "canonical": "nlp",
+      "display": "NLP",
+      "category": "ml",
+      "aliases": [
+        "natural language processing"
+      ]
+    },
+    {
+      "canonical": "node.js",
+      "display": "Node.js",
+      "category": "backend",
+      "aliases": [
+        "node",
+        "node js",
+        "nodejs"
+      ]
+    },
+    {
+      "canonical": "numpy",
+      "display": "NumPy",
+      "category": "data",
+      "aliases": []
+    },
+    {
+      "canonical": "pandas",
+      "display": "Pandas",
+      "category": "data",
+      "aliases": [
+        "panda"
+      ]
+    },
+    {
+      "canonical": "postgresql",
+      "display": "PostgreSQL",
+      "category": "database",
+      "aliases": [
+        "postgre sql",
+        "postgres"
+      ]
+    },
+    {
+      "canonical": "power bi",
+      "display": "Power BI",
+      "category": "data",
+      "aliases": [
+        "powerbi"
+      ]
+    },
+    {
+      "canonical": "python",
+      "display": "Python",
+      "category": "language",
+      "aliases": [
+        "pyhton",
+        "python3"
+      ]
+    },
+    {
+      "canonical": "pytorch",
+      "display": "PyTorch",
+      "category": "ml",
+      "aliases": [
+        "torch"
+      ]
+    },
+    {
+      "canonical": "react",
+      "display": "React",
+      "category": "frontend",
+      "aliases": [
+        "raect",
+        "react.js",
+        "reactjs"
+      ]
+    },
+    {
+      "canonical": "react native",
+      "display": "React Native",
+      "category": "mobile",
+      "aliases": [
+        "react-native",
+        "reactnative",
+        "rn"
+      ]
+    },
+    {
+      "canonical": "scikit-learn",
+      "display": "scikit-learn",
+      "category": "ml",
+      "aliases": [
+        "scikit learn",
+        "sklearn"
+      ]
+    },
+    {
+      "canonical": "sql",
+      "display": "SQL",
+      "category": "database",
+      "aliases": []
+    },
+    {
+      "canonical": "tensorflow",
+      "display": "TensorFlow",
+      "category": "ml",
+      "aliases": [
+        "tf"
+      ]
+    },
+    {
+      "canonical": "typescript",
+      "display": "TypeScript",
+      "category": "language",
+      "aliases": [
+        "ts"
+      ]
+    }
+  ]
+}
